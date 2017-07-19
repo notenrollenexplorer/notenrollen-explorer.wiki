@@ -54,7 +54,7 @@ Bei der Auseinandersetzung mit den Daten der Notenrollensammlung des Deutschen M
 
 ### Ungültige URLs
 In fast allen Datensätzen waren ungültige URLs hinterlegt, sodass diese uns zu keinen Inhalten führten. 
-Das trat z.B sowohl Links zu Cidoc CRM als auch beim Digitalen Deutschem Museum ein.
+Das geschah z.B sowohl bei Links zu Cidoc CRM als auch beim Digitalen Deutschem Museum.
 
 ### Relative Pfade
 Es sind in den Datensätzen nur relative Pfade vorhanden. Das meint, dass der Pfad aus einem Arbeitsverzeichnis beginnt und somit nicht vollständig angezeigt werden muss. Das Problem ist jedoch, dass die Pfade nicht korrekt sind. Somit hatten wir ausschließlich das Rootverzeichnis zur Verfügung, welches uns nur zur Hauptseite des Deutschen Museums führte und uns damit keine konkreten Daten bietet. 
@@ -64,7 +64,7 @@ Besser wäre es absolute Pfade zu verwenden, welche unabhängig vom Arbeitsverze
 Es fehlten die Verweise zu den Bildern. Über die Plattform [digital.deutsches-museum.de](https://digital.deutsches-museum.de) sind sie jedoch verfügbar.  
 
 ### Keine funktionierenden Wikipedia-Links
-Es sind Wikipedia-Links im Datensatz verfügbar, jedoch führen sie zu keine korrekten Webseite oder ihre Links fehlen.
+Es sind Wikipedia-Links im Datensatz verfügbar, jedoch führen sie zu keine korrekten Webseite oder ihre Links fehlten.
 
 ### Nicht identifizierbare Elemente
 Verschiedene Elemente im Datensatz sind nicht eindeutig identifizierbar und mussten über Indizes adressiert werden. Es funktionierte nur unter der Voraussetzung, dass die Reihenfolge gleich bleibt.
