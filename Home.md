@@ -24,7 +24,7 @@ Der Datensatz des Deutschen Museums  enthält ca. 3200 digitalisierte Daten von 
 
 Unsere Idee war es ein online Katalog zum Datensatz zu erstellen. 
 Auf dieser Webseite können nun die Einträge mit einer Suchfunktion durchsucht werden. Die dazu passenden Einträge werden anschließend tabellarisch ausgegeben. 
-Darüber hinaus werden die Ausgabe durch Bildmaterial ergänzt. Das kann sowohl ein Bild des Komponisten sein oder Bilder der Notenrolle, welche aus der Plattform digital.deutsches.Museum entnommen wurden. 
+Darüber hinaus werden die Ausgabe durch Bildmaterial ergänzt. Das kann sowohl ein Bild des Komponisten sein oder Bilder der Notenrolle, welche aus der Plattform [digital.deutsches-museum.de](https://digital.deutsches-museum.de) entnommen wurden. 
 Will man weitere Informationen zum Komponisten erhalten, klickt man auf seinen Namen und es werden weiter Daten zu ihm aus DBpedia entnommen und auf der Webseite angezeigt.
 
 Genauer gesagt enthält es eine Ausgabe von:
