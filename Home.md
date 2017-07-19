@@ -8,6 +8,8 @@
 <br>
 [1. Die Statistik zum Datensatz](#die-statistik-zum-datensatz)
 
+![](https://user-images.githubusercontent.com/7363404/28379800-4cc392ca-6cb5-11e7-95de-36b294e3cd74.png)
+
 ## Das Projekt 
 
 Dieses Projekt ist im Umfang des Moduls „XML - Technologien“ an der Freien Universität im Sommer 2017 entstanden. Die Rohdaten sind eine Datensammlung über Notenrollen vom Deutschen Museum, welche auch für den Coding Da Vinci Kultur Hackatom verwendet wurden.
