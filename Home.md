@@ -46,6 +46,8 @@ Um sich eine Eindruck zu machen, wie die Wiedergabe einer Notenrolle aussehen k√
 * Datenkonversion (XSLT)
 * XML Schema 
 
+![](https://user-images.githubusercontent.com/7363404/28379806-50012a56-6cb5-11e7-881e-8fafdc264e69.png)
+
 ## Die Probleme mit dem Datensatz
 
 Bei der Auseinandersetzung mit den Daten der Notenrollensammlung des Deutschen Museums kamen mehrere Probleme auf. 
