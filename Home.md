@@ -18,7 +18,7 @@ Dieses Projekt ist im Umfang des Moduls „XML - Technologien“ an der Freien U
 
 ### Die Projektbeschreibung
 
-Der Datensatz des Deutschen Museums  enthält 3200 digitalisierte Daten von Notenrollen für selbstspielende Klaviere im Zeitraum von 1905-1935. Es enthält Daten zum Werk, Künstler, Hersteller und technische Details. Digitalisierte Tonaufnahmen oder eine gesamte Sammlung von komplett eingescannten Notenrollen waren im Datensatz leider nicht enthalten. 
+Der Datensatz des Deutschen Museums  enthält ca. 3200 digitalisierte Daten von Notenrollen für selbstspielende Klaviere im Zeitraum von 1905-1935. Es enthält Daten zum Werk, Künstler, Hersteller und technische Details. Digitalisierte Tonaufnahmen oder eine gesamte Sammlung von komplett eingescannten Notenrollen waren im Datensatz leider nicht enthalten. 
 
 ### Das Projektziel
 
