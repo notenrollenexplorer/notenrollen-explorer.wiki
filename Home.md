@@ -30,6 +30,9 @@ Will man weitere Informationen zum Komponisten erhalten, klickt man auf seinen N
 Um sich eine Eindruck zu machen, wie die Wiedergabe einer Notenrolle aussehen könnte, haben wir ein beispielhaftes Stück in die Webseite integriert. 
 
 ### Implementierung    
+
+![](https://raw.githubusercontent.com/wiki/notenrollenexplorer/notenrollen-explorer/images/architecture_notenrollenexlorer.jpg)
+
 **Datenbeschaffung**  
 Die Daten können kosten- und lizenzfrei [hier](http://136.243.4.67/index.php/s/9jj8t9uZiPqjXzd) im lido-Format heruntergeladen werden. 
 Zusätzlich wurden gültige Links zu Bildern konstruiert und die Bilder separat, mit Hilfe eines Python Crawlers heruntergeladen.¹  Insgesamt wurden dadurch 12.760 Bilder (2-4 pro Datensatz) verfügbar. 
@@ -62,8 +65,6 @@ Source code:
 ⁷https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/utils/dbpedia_request.py  
 ⁸https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/utils/composer_request.sparql  
 
-
-![](https://user-images.githubusercontent.com/7363404/28379806-50012a56-6cb5-11e7-881e-8fafdc264e69.png)
 
 ## Die Probleme mit dem Datensatz
 
