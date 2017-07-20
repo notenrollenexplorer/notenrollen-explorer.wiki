@@ -29,7 +29,7 @@ Will man weitere Informationen zum Komponisten erhalten, klickt man auf seinen N
 
 Um sich eine Eindruck zu machen, wie die Wiedergabe einer Notenrolle aussehen könnte, haben wir ein beispielhaftes Stück in die Webseite integriert. 
 
-### Implementierung    
+### Die Implementierung    
 
 ![](https://raw.githubusercontent.com/wiki/notenrollenexplorer/notenrollen-explorer/images/architecture_notenrollenexlorer.jpg)
 
