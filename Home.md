@@ -2,11 +2,11 @@
 
 [1. Das Projekt ](#das-projekt)
 <br>
-[1. Der Projektaufbau ](#der-projektaufbau)
+[2. Der Projektaufbau ](#der-projektaufbau)
 <br>
-[1. Die Probleme mit dem Datensatz](#die-probleme-mit-dem-datensatz)
+[3. Die Probleme mit dem Datensatz](#die-probleme-mit-dem-datensatz)
 <br>
-[1. Die Statistik zum Datensatz](#die-statistik-zum-datensatz)
+[4. Die Statistik zum Datensatz](#die-statistik-zum-datensatz)
 
 ![](https://user-images.githubusercontent.com/7363404/28379800-4cc392ca-6cb5-11e7-95de-36b294e3cd74.png)
 
@@ -54,7 +54,6 @@ Um die Informationen im Notenrollen-Explorer um sinnvolle Daten zu ergänzen, we
 Dies schließt Name,  Geschlecht, Geburts- und Sterbeort, Geburts- und Sterbedatum,  eine Kurzbeschreibung sowie ein Bild des Komponisten ein. 
 Beim Klick auf den entsprechenden Link wird  über einen Python Wrapper⁷ die passende SPARQL-Abfrage⁸ ausgelöst und das Ergebnis nach Erhalt in der Website dargestellt. 
 
-
 Source code:  
 ¹https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/scripts/getpics.py  
 ²https://github.com/notenrollenexplorer/notenrollenexplorer/blob/master/scripts/gen_production_data.xslt  
@@ -65,6 +64,22 @@ Source code:
 ⁷https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/utils/dbpedia_request.py  
 ⁸https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/utils/composer_request.sparql  
 
+### Ansichten der fertigen Applikation
+
+**Home**  
+![](https://raw.githubusercontent.com/wiki/notenrollenexplorer/notenrollen-explorer/images/home.jpg)
+
+**Suchansicht**  
+![](https://raw.githubusercontent.com/wiki/notenrollenexplorer/notenrollen-explorer/images/explore.jpg)
+
+**Objektdetails**  
+![](https://raw.githubusercontent.com/wiki/notenrollenexplorer/notenrollen-explorer/images/details.jpg)
+
+**Details zum Komponisten**  
+![](https://raw.githubusercontent.com/wiki/notenrollenexplorer/notenrollen-explorer/images/composer.jpg)
+
+**Notenrollen-Player**  
+![](https://raw.githubusercontent.com/wiki/notenrollenexplorer/notenrollen-explorer/images/player.jpg)
 
 ## Die Probleme mit dem Datensatz
 
