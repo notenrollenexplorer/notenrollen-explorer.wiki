@@ -1,4 +1,4 @@
-# Willkommen zum notenrollen-explorer Wiki!
+# Willkommen im notenrollen-explorer Wiki!
 
 [1. Das Projekt ](#das-projekt)
 <br>
@@ -12,7 +12,7 @@
 
 ## Das Projekt 
 
-Dieses Projekt ist im Umfang des Moduls „XML - Technologien“ an der Freien Universität im Sommer 2017 entstanden. Die Rohdaten sind eine Datensammlung über Notenrollen vom Deutschen Museum, welche auch für den Coding Da Vinci Kultur Hackatom verwendet wurden.
+Dieses Projekt ist im Umfang des Moduls „XML - Technologien“ an der Freien Universität Berlin im Sommer 2017 entstanden. Die Rohdaten sind eine Datensammlung über Notenrollen vom Deutschen Museum, welche auch für den Coding Da Vinci Kultur Hackaton verwendet wurden.
 
 ## Der Projektaufbau
 
@@ -27,24 +27,41 @@ Auf dieser Webseite können nun die Einträge mit einer Suchfunktion durchsucht 
 Darüber hinaus werden die Ausgabe durch Bildmaterial ergänzt. Das kann sowohl ein Bild des Komponisten sein oder Bilder der Notenrolle, welche aus der Plattform [digital.deutsches-museum.de](https://digital.deutsches-museum.de) entnommen wurden. 
 Will man weitere Informationen zum Komponisten erhalten, klickt man auf seinen Namen und es werden weiter Daten zu ihm aus DBpedia entnommen und auf der Webseite angezeigt.
 
-Genauer gesagt enthält es eine Ausgabe von:
-* Name
-* Geschlecht 
-* Geburtstag
-* Geburtsort
-* Todestag 
-* Sterbeort
-* Beschreibung 
-
 Um sich eine Eindruck zu machen, wie die Wiedergabe einer Notenrolle aussehen könnte, haben wir ein beispielhaftes Stück in die Webseite integriert. 
 
-### Die verwendete Technik 
-`//Das muss noch ergänzt werden`
-* Verwendung einer XML Datenbank und eines XML Query (Datenbank)
-* XML Daten von einem SOAP oder Rest Server 
-* Daten von einem Linked Data Endjoint (z.b DBpedia)(SPARQL Anfrage an dbpedia für weitere Informationen zum Komponisten)
-* Datenkonversion (XSLT)
-* XML Schema 
+### Implementierung    
+**Datenbeschaffung**  
+Die Daten können kosten- und lizenzfrei [hier](http://136.243.4.67/index.php/s/9jj8t9uZiPqjXzd) im lido-Format heruntergeladen werden. 
+Zusätzlich wurden gültige Links zu Bildern konstruiert und die Bilder separat, mit Hilfe eines Python Crawlers heruntergeladen.¹  Insgesamt wurden dadurch 12.760 Bilder (2-4 pro Datensatz) verfügbar. 
+
+**Die Entwicklungsumgebung**    
+Um eine einheitliche Arbeitsumgebung für die Projektbeteiligten zu gewährleisten, werden Docker Container - jeweils als Web- und Datenbankserver - verwendet.  
+
+**Transformation und Laden der Daten**    
+Nach Sichtung wurden die lido-Rohdaten mittels XSLT-Prozessor der Python lxml-Library
+zu einer einzigen Datei verdichtet², diese enthält die für die Darstellung im Produkt erforderlichen Daten in deutlich vereinfachter Struktur. Das Ergebnis der Transformation wurde nach Validierung³ in die BaseX Datenbank geladen. 
+
+**Von der Datenbank in die Website**    
+Die Daten werden per XQuery-Abfragen als HTTP Request über eine REST-Schnittstelle vom Webserver aus der Datenbank geholt, erneut strukturiert (Python dictionary) und an die Website übergeben.⁴ ⁵ 
+Die Darstellung wird durch übliche Technolgien, also HTML-Templates, JavaScript und CSS realisiert, sodass das Ergebnis anschaulich in gängigen Webbrowsern betrachtet werden kann. 
+Zur Steuerung der Datenbankinteraktionen⁵, Verarbeitung der Daten und zum Erzeugen von Verweisen⁶ sowie Webinhalten aus den Templates⁴ wird Python bzw. dessen Webframework Django verwendet. 
+
+**Anreicherung von Personendaten**    
+Um die Informationen im Notenrollen-Explorer um sinnvolle Daten zu ergänzen, werden zum Komponisten des jeweiligen Objekts automatisiert Daten des linked data Projekts Dbpedia bezogen. 
+Dies schließt Name,  Geschlecht, Geburts- und Sterbeort, Geburts- und Sterbedatum,  eine Kurzbeschreibung sowie ein Bild des Komponisten ein. 
+Beim Klick auf den entsprechenden Link wird  über einen Python Wrapper⁷ die passende SPARQL-Abfrage⁸ ausgelöst und das Ergebnis nach Erhalt in der Website dargestellt. 
+
+
+Source code:  
+¹https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/scripts/getpics.py  
+²https://github.com/notenrollenexplorer/notenrollenexplorer/blob/master/scripts/gen_production_data.xslt  
+³https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/res/Schema.xsd  
+⁴https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/views.py  
+⁵https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/utils/database.py  
+⁶https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/urls.py  
+⁷https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/utils/dbpedia_request.py  
+⁸https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/src/notenrollen/utils/composer_request.sparql  
+
 
 ![](https://user-images.githubusercontent.com/7363404/28379806-50012a56-6cb5-11e7-881e-8fafdc264e69.png)
 
