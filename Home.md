@@ -34,7 +34,7 @@ Auf dieser Webseite können nun die Einträge mit einer Suchfunktion durchsucht 
 Darüber hinaus wird die Ausgabe durch Bildmaterial ergänzt. Das kann sowohl ein Bild des Komponisten sein oder Bilder der Notenrolle, welche aus der Plattform [digital.deutsches-museum.de](https://digital.deutsches-museum.de) entnommen wurden. 
 Will man weitere Informationen zum Komponisten erhalten, klickt man auf seinen Namen und es werden weitere Daten zu ihm aus DBpedia entnommen und auf der Webseite angezeigt.
 
-Um sich eine Eindruck zu machen, wie die Wiedergabe einer Notenrolle aussehen könnte, haben wir beispielhaft ein  Stück in die Webseite integriert. 
+Um sich einen Eindruck zu machen, wie die Wiedergabe einer Notenrolle aussehen könnte, haben wir beispielhaft ein  Stück in die Webseite integriert. 
 
 ### Implementierung    
 
