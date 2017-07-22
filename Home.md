@@ -184,23 +184,23 @@ Verschiedene Elemente im Datensatz sind nicht eindeutig identifizierbar und muss
 |lido:objectDescriptionWrap    |3235x   |strings  |        |	
 |lido:measurementsSet          |3233x	|strings  |        |	
 |lido:objectMeasurements       |3233x	|strings  |        |	
-|lido:objectMeasurementsSet   |	3233x	|strings  |          | 
-|lido:objectMeasurementsWrap|  	3233x	|strings  |	|
-|lido:extentMeasurements   |    3233x	|1 value  |leaf|
-|lido:measurementValue  |       3233x	|numeric(256-328)|leaf|
-|lido:measurementUnit     |  	3233x	|1 value|	leaf|
-|lido:measurementType      |    3233x	|1 value|	leaf|
-|lido:objectRelationWrap    |   3198x	|strings|	|
-|lido:inscriptionDescription | 	3184x	|strings|	|
-|lido:relatedWorksWrap      |  	3091x	|strings|	|
-|lido:eventName             |	2486x	|strings|	|
-|lido:resourceWrap           |	2374x	|strings|	|
-|lido:resourceSet            | 	2374x	|strings|	|
-|lido:resourceType           | 	2374x	|strings|	|
-|lido:subjectWrap            | 	2166x	|strings|	|
-|lido:subjectSet            | 	2166x	|strings|	|
-|lido:subject                | 	2166x	|strings|	|
-|lido:subjectConcept        | 	2166x	|strings|	|
+|lido:objectMeasurementsSet    |3233x	|strings  |        | 
+|lido:objectMeasurementsWrap   |3233x	|strings  |	   |
+|lido:extentMeasurements       |3233x	|1 value  |leaf    |
+|lido:measurementValue         |3233x	|numeric(256-328)|leaf|
+|lido:measurementUnit          |3233x	|1 value  |leaf    |
+|lido:measurementType          |3233x	|1 value  |leaf    |
+|lido:objectRelationWrap       |3198x	|strings  |        |
+|lido:inscriptionDescription   |3184x	|strings  |	   |
+|lido:relatedWorksWrap         |3091x	|strings  |	   |
+|lido:eventName                |2486x	|strings  |	   |
+|lido:resourceWrap             |2374x	|strings  |	   |
+|lido:resourceSet              |2374x	|strings  |	   |
+|lido:resourceType             |2374x	|strings  |	   |
+|lido:subjectWrap              |2166x	|strings  |	   |
+|lido:subjectSet               |2166x	|strings  |	   |
+|lido:subject                  |2166x	|strings  |	   |
+|lido:subjectConcept           |2166x	|strings  |	   |
 
 **Attributes:**
 
