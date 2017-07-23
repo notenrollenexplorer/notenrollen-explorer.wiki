@@ -2,21 +2,23 @@
 
 [  1. Das Projekt ](#das-projekt) 
 <br>
+
 [  2. Der Projektaufbau ](#der-projektaufbau)
 <br>
-[2.1 Projektbeschreibung](#projektbeschreibung)
+    - [2.1 Projektbeschreibung](#projektbeschreibung)
 <br>
-[2.2 Projektziel](#projektziel)
+    - [2.2 Projektziel](#projektziel)
 <br>
-[2.3 Implementierung](#implementierung)
+    - [2.3 Implementierung](#implementierung)
 <br>
-[2.4 Ansichten der fertigen Applikation](#ansichten-der-fertigen-applikation)
+    - [2.4 Ansichten der fertigen Applikation](#ansichten-der-fertigen-applikation)
 <br>
+
 [  3. Die Daten](#die-daten)
 <br>
-[3.1 Allgemeine Auswertung](#allgemeine_auswertung)
+    - [3.1 Allgemeine Auswertung](#allgemeine_auswertung)
 <br>
-[3.2 Probleme](#probleme)
+    - [3.2 Probleme](#probleme)
 <br>
 ![](https://user-images.githubusercontent.com/7363404/28379800-4cc392ca-6cb5-11e7-95de-36b294e3cd74.png)
 
@@ -101,6 +103,8 @@ etwas erschwert.
 
 Der Datenbestand setzt sich aus 3.253 Dateien mit je einem Objekt zusammen. 77 mögliche Elemente können neben Metadaten Informationen über Name, Hersteller, technische Details, beteiligte Personen und weitere enthalten. 
 Mehr Details [hier](https://github.com/notenrollenexplorer/notenrollen-explorer/blob/master/doc/notenrollen_dataset_statistics.xlsx).
+
+Im Allgemeinen hätten wir uns sehr gewünscht, dass der Datenbestand digitalisierte Tonaufnahmen oder eine gesamte Sammlung von komplett eingescannten Notenrollen enthalten würde.
 
 ### Probleme
 Bei der Auseinandersetzung mit den Daten der Notenrollensammlung des Deutschen Museums fielen einige Probleme bzw. Inkonsistenzen auf. 
